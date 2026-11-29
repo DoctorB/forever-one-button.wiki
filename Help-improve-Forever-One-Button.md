@@ -105,5 +105,22 @@ the next release, and the release notes say so. For example, version 1.2.7
 taught the add-on a different spell number some characters have for the
 Warrior's Charge, and that came straight from a log a player sent.
 
+### Logs received so far
+
+These are the logs sent through the share page up to 29 November 2026:
+
+| | |
+|---|---:|
+| Logs received | 11 |
+| Fights recorded | 907 |
+| Spells and items cast | 6,619 |
+| Classes | Warrior (6 logs), Rogue (4), Paladin (1) |
+| Character levels | 8 to 29 |
+| Add-on versions | 1.1.6 to 1.2.14 |
+
+No log has come yet from a Hunter, Shaman, Priest, Mage, Warlock or Druid,
+or from a character above level 29. If you play one of them, your log would
+be especially welcome.
+
 So if you ever wondered whether sending one makes a difference: it does.
 **Thank you** to everyone who already has!

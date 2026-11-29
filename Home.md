@@ -14,6 +14,9 @@ of action buttons you bind yourself. You press every key.
 - **[Help improve Forever One Button](Help-improve-Forever-One-Button)**:
   why keeping the add-on up to date matters, and how to send a diagnostic
   log in a minute if something feels off.
+- **[Rotations while leveling](Rotations-while-leveling)**: the priority
+  lists the add-on follows from level 1 to 59, for every class and talent
+  tree.
 
 Found a problem or have an idea? Open an
 [issue](https://github.com/DoctorB/forever-one-button/issues).
